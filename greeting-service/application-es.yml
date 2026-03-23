@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name:
+      startup
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - '*'
+  endpoint:
+    health:
+      show-details: always
+
+greeting-service:
+  greeting: "Hola"
+  defaultValue: "Mundo"
