@@ -16,5 +16,5 @@ management:
       show-details: always
 
 greeting-service:
-  greeting: "Ciao"
+  greeting: "Pronto"
   defaultValue: "Mundo"
